@@ -17,7 +17,7 @@ As far as is possible through plugins this plugin will remember the last zoom le
 For when it can't you can recall the last zoom level with CTRL-U or the "View/Zoom to last level" menu.
 
 # Releases
-Get your updated plugin over here : [https://github.com/mattcasters/kettle-debug-plugin/releases](Releases)
+Get your updated plugin over here : [Releases](https://github.com/mattcasters/kettle-debug-plugin/releases)
 
 
 
