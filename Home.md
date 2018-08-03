@@ -16,7 +16,8 @@ You can *disable* this by setting KETTLE_DEBUG_DURATION to N or false;
 As far as is possible through plugins this plugin will remember the last zoom level of transformations and jobs.
 For when it can't you can recall the last zoom level with CTRL-U or the "View/Zoom to last level" menu.
 
-
+# Releases
+Get your updated plugin over here : [https://github.com/mattcasters/kettle-debug-plugin/releases](Releases)
 
 
 
