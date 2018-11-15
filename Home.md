@@ -6,6 +6,12 @@ You can set a specific debug level on a step.  This debugging information is sto
 Make sure to clear all step debugging information from your transformation before checking it into version control.  Use the step menu item for this.
 * Clear all : "step / Logging ... / Clear all logging info from steps"
 
+
+
+# Job entry debug level
+
+You can set a specific debug level on a job entry.  This information is also stored in the job metadata.  The same options as for the step (see above) are also available in the job entry right click menu.  You can opt to not only modify the logging level but also choose to log (minimal logging level) the result after execution, modified variables (compared to the parent job at the start), result rows and result files. 
+
 # Duration timing information
 
 With this plugin enabled you now see the duration of transformations and jobs when they're done.
