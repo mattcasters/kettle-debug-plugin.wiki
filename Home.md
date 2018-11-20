@@ -23,7 +23,7 @@ Below are the affected attributes added. As you can see they are pretty self exp
 * End row: end_row
 * The condition XML: condition
 
-##Job entry metadata attributes:
+## Job entry metadata attributes:
 * The logging level: log_level
 * Log result?: entry_log_result (Y/N)
 * Log variables?: entry_log_variables (Y/N)
