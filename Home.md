@@ -18,17 +18,17 @@ To support the ability to debug specific steps or job entries on remote servers 
 Below are the affected attributes added. As you can see they are pretty self explanatory:
 
 ## Step metadata attributes:
-* The logging level: log_level
-* Start row: start_row
-* End row: end_row
-* The condition XML: condition
+* The logging level: **log_level**
+* Start row: **start_row**
+* End row: **end_row**
+* The condition XML: **condition**
 
 ## Job entry metadata attributes:
-* The logging level: log_level
-* Log result?: entry_log_result (Y/N)
-* Log variables?: entry_log_variables (Y/N)
-* Log result rows?: entry_log_result_rows (Y/N)
-* Log result files?: entry_log_result_files (Y/N)
+* The logging level: **log_level**
+* Log result?: **entry_log_result** (Y/N)
+* Log variables?: **entry_log_variables** (Y/N)
+* Log result rows?: **entry_log_result_rows** (Y/N)
+* Log result files?: **entry_log_result_files** (Y/N)
 
 # Duration timing information
 
